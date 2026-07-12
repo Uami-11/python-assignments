@@ -1,6 +1,6 @@
 # Nirwan Maharjan
 
-sent_in_usd = float(input("Enter how much money to send: "))
+sent_in_usd = float(input("Enter how much money to send (USD): "))
 
 sent_in_npr = sent_in_usd * 152
 
