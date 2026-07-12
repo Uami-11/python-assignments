@@ -1,0 +1,10 @@
+# Nirwan Maharjan
+
+weight = float(input("Enter weight in kg: "))
+height_cm = float(input("Enter height in cm: "))
+
+height_m = height_cm / 100
+
+bmi = weight / (height_m ** 2)
+
+print(f"Your BMI is {round(bmi, 1)}")
