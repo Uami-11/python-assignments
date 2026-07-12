@@ -13,4 +13,4 @@ monthly_service = 1500
 
 total_bill += monthly_service
 
-print(f"The total bill is {total_bill}")
+print(f"The total bill is Rs. {total_bill}")
